@@ -1,16 +1,13 @@
-# React + Vite
+Auth App is a secure authentication application that provides Two-Factor Authentication (2FA) using time-based one-time passwords (TOTP). The goal of this project is to improve account security by adding an additional verification layer during user login.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The application allows users to securely authenticate by generating a temporary OTP that expires after a short time. This prevents unauthorized access even if login credentials are exposed.
 
-Currently, two official plugins are available:
+This project demonstrates concepts such as:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+1. User authentication
 
-## React Compiler
+2. OTP generation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+3. Secure login flows
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+4. Basic security practices in modern web applications
