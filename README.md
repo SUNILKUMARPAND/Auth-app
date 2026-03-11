@@ -1,15 +1,37 @@
-Auth App is a secure authentication application that provides Two-Factor Authentication (2FA) using time-based one-time passwords (TOTP). The goal of this project is to improve account security by adding an additional verification layer during user login.
+# Simple Auth App
 
-The application allows users to securely authenticate by generating a temporary OTP that expires after a short time. This prevents unauthorized access even if login credentials are exposed.
+This is a simple authentication application built using React. The app demonstrates basic user authentication functionality including login, logout, and protected routes.
 
-This project demonstrates concepts such as:
+## Features
 
-1. User authentication
+* User Login and Logout
+* Protected Routes
+* Simple Authentication State Management
+* Clean and Responsive UI
+* Built with React functional components and hooks
 
-2. OTP generation
+## Tech Stack
 
-3. Secure login flows
+* React.js
+* JavaScript (ES6+)
+* React Router
+* CSS
 
-4. Basic security practices in modern web applications
+## Purpose
+
+This project was created to practice and demonstrate authentication flow in a React application. It shows how to manage login state and restrict access to certain pages unless the user is authenticated.
+
+## Getting Started
+
+1. Clone the repository
+2. Install dependencies using `npm install`
+3. Start the development server using `npm run dev`
+
+## Future Improvements
+
+* Add JWT authentication
+* Connect with a backend API
+* Add form validation
+* Improve UI/UX
 
 Do Visit Auth-app - https://sunilpanda-auth-app.netlify.app/
